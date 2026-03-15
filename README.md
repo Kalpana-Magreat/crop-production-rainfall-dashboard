@@ -27,8 +27,5 @@ The dataset contains:
 - Production
 - Total Rainfall
 
-## Dashboard Preview
-(Add screenshot here)
-
 ## Author
 Kalpana Magreat A
